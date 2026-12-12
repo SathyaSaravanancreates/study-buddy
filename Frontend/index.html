@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>StudyMate AI</title>
+  <link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <nav>
+    <span class="brand">StudyBud AI</span>
+  </nav>
+
+  <header class="hero" id="upload">
+    <div>
+      <h1>Your notes,<br><span>made clear.</span></h1>
+      <p class="lead">Your personal study assistant. Upload your study material and learn smarter.</p>
+      <form class="ask" id="askForm">
+        <input id="question" type="text" placeholder="Ask about your material…" aria-label="Your question">
+        <button type="submit" aria-label="Ask">→</button>
+      </form>
+    </div>
+
+    <section class="upload glass" id="dropZone">
+      <div class="pages" aria-hidden="true"><i></i><i></i><i>PDF</i></div>
+      <h2>Upload your PDF</h2>
+      <p id="fileStatus" aria-live="polite">Choose a PDF or drop it here</p>
+      <input type="file" id="fileInput" accept="application/pdf,.pdf" hidden>
+      <button type="button" class="choose" id="chooseBtn">Choose PDF</button>
+    </section>
+  </header>
+
+  <main>
+    <section class="actions" id="features">
+      <button type="button" class="card glass" data-action="summarize"><b>≡</b><span><strong>Summarize</strong>Get concise notes</span><em>→</em></button>
+      <button type="button" class="card glass" data-action="quiz"><b>?</b><span><strong>Generate quiz</strong>Test your knowledge</span><em>→</em></button>
+      <button type="button" class="card glass" data-action="ask"><b>✧</b><span><strong>Ask questions</strong>Ask about your uploaded material</span><em>→</em></button>
+    </section>
+    <p class="note" id="note" aria-live="polite"></p>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
