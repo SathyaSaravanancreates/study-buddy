@@ -1,0 +1,14 @@
+
+__pycache__/
+*.py[cod]
+
+
+backend/faiss_index.bin
+backend/chunks.pkl
+
+backend/uploaded_document.pdf
+
+
+.env
+venv/
+.venv/
