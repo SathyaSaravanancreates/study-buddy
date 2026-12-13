@@ -175,6 +175,17 @@ Open the application:
 
 ---
 
+## AI Tools Used
+
+| Tool | How it contributed |
+|---|---|
+| Claude | Helped write the project code |
+| ChatGPT | Helped debug errors |
+| Cursor AI | Helped write other parts of the code |
+
+**AI model inside the application:** Llama 3.2, run locally through Ollama, generates the answers to users' questions from the content retrieved from their documents.
+
+
 ## Future Improvements
 
 - Experiment with improved chunking strategies.
