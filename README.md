@@ -1,4 +1,4 @@
-# StudyBub AI
+# StudyBud AI
 
 **An AI-powered document-based learning assistant using Retrieval-Augmented Generation (RAG).**
 
