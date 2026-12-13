@@ -12,7 +12,13 @@ The application combines local Large Language Models (LLMs), semantic search, an
 
 **Watch the 2-minute demonstration:**
 
-[View StudyMate AI Demo](YOUR_VIDEO_LINK_HERE)
+
+
+https://github.com/user-attachments/assets/6026bbd9-4b80-40bc-b9db-f7ba958e2415
+
+
+
+
 
 ---
 
@@ -49,7 +55,8 @@ The following diagram illustrates the overall architecture and data flow of Stud
 
 <!-- Replace the image path below with your architecture image location -->
 
-![StudyMate AI System Architecture](assets/system-architecture.png)
+<img width="467" height="693" alt="system_architecture png" src="https://github.com/user-attachments/assets/40267772-26f1-436b-9310-34809ea46b11" />
+
 
 ---
 
