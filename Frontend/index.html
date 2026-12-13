@@ -39,7 +39,19 @@
       <button type="button" class="card glass" data-action="ask"><b>✧</b><span><strong>Ask questions</strong>Ask about your uploaded material</span><em>→</em></button>
     </section>
     <p class="note" id="note" aria-live="polite"></p>
+    <section class="history" id="history" hidden>
+      <h2>Your questions and results</h2>
+      <p>Select one to open it again.</p>
+      <ul id="historyList"></ul>
+    </section>
   </main>
+  <dialog class="sheet" id="sheet" aria-labelledby="sheetTitle">
+    <header>
+      <div><h2 id="sheetTitle"></h2><p id="sheetSub"></p></div>
+      <button type="button" id="sheetClose" aria-label="Close">✕</button>
+    </header>
+    <div class="sheet-body" id="sheetBody"></div>
+  </dialog>
   <script src="script.js"></script>
 </body>
 </html>
