@@ -14,7 +14,7 @@ The application combines local Large Language Models (LLMs), semantic search, an
 
 [View StudyMate AI Demo](YOUR_VIDEO_LINK_HERE)
 
-<!-- Add application screenshots here -->
+---
 
 ## Features
 
@@ -45,44 +45,11 @@ The application combines local Large Language Models (LLMs), semantic search, an
 
 ## System Architecture
 
-```text
-                 USER
-                   |
-                   v
-             FRONTEND
-          HTML, CSS, JavaScript
-                   |
-                   v
-              FASTAPI
-             BACKEND
-                   |
-          +--------+---------+
-          |                  |
-          v                  v
-     PDF PROCESSING      USER QUERY
-       PyMuPDF               |
-          |                  v
-          v             EMBEDDING
-       CHUNKING          GENERATION
-          |                  |
-          v                  v
-      EMBEDDING            FAISS
-      GENERATION         RETRIEVAL
-          |                  |
-          v                  v
-         FAISS <--------- CONTEXT
-                             |
-                             v
-                       LLAMA 3.2
-                             |
-                             v
-                      GENERATED ANSWER
-                             |
-                             v
-                         FRONTEND
-```
+The following diagram illustrates the overall architecture and data flow of StudyMate AI, including document processing, embedding generation, vector retrieval, and AI-powered response generation.
 
-*The summarization and quiz-generation features use the extracted document content, while question answering uses retrieval-augmented generation.*
+<!-- Replace the image path below with your architecture image location -->
+
+![StudyMate AI System Architecture](assets/system-architecture.png)
 
 ---
 
@@ -122,6 +89,9 @@ study-buddy/
 │   ├── style.css
 │   └── script.js
 │
+├── assets/
+│   └── system-architecture.png
+│
 ├── .gitignore
 └── README.md
 ```
@@ -131,8 +101,6 @@ study-buddy/
 ## Installation and Setup
 
 ### Prerequisites
-
-Make sure the following are installed:
 
 - Python 3.10 or later
 - Ollama
@@ -153,8 +121,6 @@ pip install fastapi uvicorn python-multipart pymupdf faiss-cpu ollama numpy
 
 ### 3. Download the required models
 
-Install the models through Ollama:
-
 ```bash
 ollama pull llama3.2
 ollama pull nomic-embed-text
@@ -164,49 +130,31 @@ Make sure Ollama is running before starting the application.
 
 ### 4. Start the backend
 
-Navigate to the backend directory:
-
 ```bash
 cd backend
-```
-
-Start the FastAPI server:
-
-```bash
 uvicorn main:app --reload --port 8001
 ```
 
-The backend will be available at:
+Backend URL: `http://127.0.0.1:8001`
 
-`http://127.0.0.1:8001`
-
-API documentation:
-
-`http://127.0.0.1:8001/docs`
+API documentation: `http://127.0.0.1:8001/docs`
 
 ### 5. Start the frontend
 
-Open a separate terminal and navigate to the Frontend directory:
+Open another terminal:
 
 ```bash
 cd Frontend
-```
-
-Start the frontend server:
-
-```bash
 python -m http.server 5500
 ```
 
-Open the application in your browser:
+Open the application:
 
 `http://127.0.0.1:5500`
 
 ---
 
 ## Key Concepts Explored
-
-This project provided practical experience with:
 
 - Retrieval-Augmented Generation (RAG)
 - Text chunking and document processing
