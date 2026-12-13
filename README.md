@@ -1,4 +1,4 @@
-# StudyMate AI
+# StudyBub AI
 
 **An AI-powered document-based learning assistant using Retrieval-Augmented Generation (RAG).**
 
@@ -183,4 +183,4 @@ Open the application:
 
 Developed as a hands-on project to explore AI application development, Retrieval-Augmented Generation, and local LLM integration.
 
-**StudyMate AI — Making document-based learning more interactive.**
+**StudyBud AI — Making document-based learning more interactive.**
