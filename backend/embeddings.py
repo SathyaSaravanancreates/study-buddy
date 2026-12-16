@@ -14,7 +14,6 @@ def generate_embedding(text):
     return embedding
 
 
-# Test the embedding model
 if __name__ == "__main__":
 
     sample_text = "A transformer works on electromagnetic induction."

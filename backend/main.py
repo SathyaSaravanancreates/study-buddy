@@ -129,7 +129,6 @@ def summarize_document():
             detail="Please upload a PDF first."
         )
 
-    # Combine all extracted PDF chunks
     document_text = "\n\n".join(
         chunk["text"] for chunk in stored_chunks
     )
@@ -180,7 +179,7 @@ def generate_quiz():
             detail="Please upload a PDF first."
         )
 
-    # Combine document chunks
+    
     document_text = "\n\n".join(
         chunk["text"] for chunk in stored_chunks
     )

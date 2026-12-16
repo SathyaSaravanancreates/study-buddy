@@ -7,16 +7,15 @@ import pickle
 
 def create_vector_store(chunks):
 
-    # Remove empty chunks
     valid_chunks = [
         chunk for chunk in chunks
         if chunk["text"].strip()
     ]
 
-    # Extract text from chunks
+    
     texts = [chunk["text"] for chunk in valid_chunks]
 
-    # Generate embeddings for all chunks
+    
     response = ollama.embed(
         model="nomic-embed-text",
         input=texts
@@ -27,14 +26,14 @@ def create_vector_store(chunks):
         dtype="float32"
     )
 
-    # Normalize vectors for cosine similarity
+    
     faiss.normalize_L2(embeddings)
 
-    # Create FAISS index
+    
     dimension = embeddings.shape[1]
     index = faiss.IndexFlatIP(dimension)
 
-    # Add embeddings to FAISS
+    
     index.add(embeddings)
 
     return index, valid_chunks
@@ -42,7 +41,7 @@ def create_vector_store(chunks):
 
 def search_chunks(query, index, chunks, top_k=3):
 
-    # Convert student question into an embedding
+    
     response = ollama.embed(
         model="nomic-embed-text",
         input=query
@@ -53,10 +52,10 @@ def search_chunks(query, index, chunks, top_k=3):
         dtype="float32"
     )
 
-    # Normalize query vector
+    
     faiss.normalize_L2(query_vector)
 
-    # Search FAISS
+    
     scores, indices = index.search(query_vector, top_k)
 
     results = []

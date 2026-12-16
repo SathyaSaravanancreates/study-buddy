@@ -20,7 +20,6 @@ def extract_text(pdf_path):
     return pages
 
 
-# Run this file directly to test extraction
 if __name__ == "__main__":
 
     pages = extract_text("sample.pdf")
